@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "jupyter": "^0.0.0",
+    "pandas": "^0.0.3",
+    "torch": "^0.2.7",
+    "yfinance": "^0.0.6"
+  }
+}
